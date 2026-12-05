@@ -1,0 +1,9 @@
+# Python 3.13.9
+# 6단계: 핵심어 추출, 빈도 분석 P, 덴드로그램, t-SNE, 단어 임베딩 P, 강건성 검증
+
+numpy==2.5.4
+scipy==1.18.1
+pandas==3.1.1
+matplotlib==3.11.2
+openpyxl==3.1.5
+scikit-learn==1.7.2
